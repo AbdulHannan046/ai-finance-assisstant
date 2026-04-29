@@ -1,0 +1,107 @@
+[
+  {
+    "id": "TXN-1001",
+    "date": "2026-04-01",
+    "amount": 4500.00,
+    "category": "Income",
+    "description": "Client Payment - Remote Automation Project"
+  },
+  {
+    "id": "TXN-1002",
+    "date": "2026-04-03",
+    "amount": 20.00,
+    "category": "Software",
+    "description": "n8n Cloud Subscription"
+  },
+  {
+    "id": "TXN-1003",
+    "date": "2026-04-05",
+    "amount": 12.50,
+    "category": "Software",
+    "description": "GitHub Copilot Monthly"
+  },
+  {
+    "id": "TXN-1004",
+    "date": "2026-04-06",
+    "amount": 45.00,
+    "category": "Food",
+    "description": "Casa Antojo - Dinner Meeting"
+  },
+  {
+    "id": "TXN-1005",
+    "date": "2026-04-08",
+    "amount": 150.00,
+    "category": "Utilities",
+    "description": "Electricity & Internet Bundle"
+  },
+  {
+    "id": "TXN-1006",
+    "date": "2026-04-10",
+    "amount": 85.00,
+    "category": "Marketing",
+    "description": "Instagram Ads - Sponsored Post"
+  },
+  {
+    "id": "TXN-1007",
+    "date": "2026-04-12",
+    "amount": 210.00,
+    "category": "Groceries",
+    "description": "Supermarket Runs & Supplies"
+  },
+  {
+    "id": "TXN-1008",
+    "date": "2026-04-15",
+    "amount": 40.00,
+    "category": "Software",
+    "description": "AWS Web Services & Hosting"
+  },
+  {
+    "id": "TXN-1009",
+    "date": "2026-04-18",
+    "amount": 18.00,
+    "category": "Software",
+    "description": "Groq API Usage & Inference"
+  },
+  {
+    "id": "TXN-1010",
+    "date": "2026-04-20",
+    "amount": 650.00,
+    "category": "Income",
+    "description": "Freelance - CRM Sync Setup"
+  },
+  {
+    "id": "TXN-1011",
+    "date": "2026-04-22",
+    "amount": 35.00,
+    "category": "Food",
+    "description": "Coffee Shop - Remote Work Space"
+  },
+  {
+    "id": "TXN-1012",
+    "date": "2026-04-24",
+    "amount": 55.00,
+    "category": "Transport",
+    "description": "Uber Rides"
+  },
+  {
+    "id": "TXN-1013",
+    "date": "2026-04-26",
+    "amount": 120.00,
+    "category": "Shopping",
+    "description": "Tech Accessories - Keyboard"
+  },
+  {
+    "id": "TXN-1014",
+    "date": "2026-04-28",
+    "amount": 30.00,
+    "category": "Food",
+    "description": "Food Delivery - Pizza"
+  },
+  {
+    "id": "TXN-1015",
+    "date": "2026-04-29",
+    "amount": 500.00,
+    "category": "Savings",
+    "description": "Transfer to Emergency Fund"
+  }
+]
