@@ -54,4 +54,4 @@ Import the provided `workflow.json` into your local n8n instance and execute the
 
 ## 💡 Example Queries
 * **API Routing:** "How much did I spend on Food?"
-* **RAG Routing:** "What is the 50/30/20 budgeting rule?"
+* **RAG Routing:** "What is the difference between snowball and avalanche method?"
